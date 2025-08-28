@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>eat shit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <h1>e sar ma lar </h1>
+      <h2 id="wishMessage"></h2>
+      <a href="index.html"><button>Go Back</button></a>
+  </div>
+
+  <script>
+    const wishes = [
+        "_____________________",
+        "olo olo olo olo ",
+        "jdbljdsdvkdjvoushkjdjghj",
+        "djgkdjgklgjhv hdfhgkjdb dkhgkzkzxcfgdhhsdjfh;au"
+    ];
+
+    const randomWish = wishes[Math.floor(Math.random() * wishes.length)];
+    document.getElementById("wishMessage").textContent = randomWish;
+  </script>
+</body>
+</html>
